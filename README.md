@@ -182,7 +182,3 @@ People Analytics Data Scientist
 ## 📄 License
 
 Open for portfolio and educational use.
-
----
-
-*Last updated: February 18, 2026*
